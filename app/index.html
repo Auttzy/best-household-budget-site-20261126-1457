@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dompet Keluarga — Anggaran Rumah Tangga</title>
+<meta name="description" content="Dompet Keluarga: catat pemasukan dan pengeluaran rumah tangga, atur anggaran tiap kategori, dan kejar target tabungan — semua tersimpan di perangkatmu.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">◉</span>
+      <span class="brand-name">Dompet Keluarga</span>
+      <span class="brand-tag">Anggaran rumah tangga</span>
+    </a>
+    <nav class="mainnav" aria-label="Navigasi utama">
+      <a href="#/" data-nav="dashboard">Dasbor</a>
+      <a href="#/transaksi" data-nav="transaksi">Transaksi</a>
+      <a href="#/anggaran" data-nav="anggaran">Anggaran</a>
+      <a href="#/tujuan" data-nav="tujuan">Tujuan Tabungan</a>
+    </nav>
+    <div class="monthbox">
+      <label for="month-select">Bulan</label>
+      <select id="month-select" aria-label="Pilih bulan"></select>
+    </div>
+  </div>
+</header>
+<main id="app" class="wrap"></main>
+<footer class="foot wrap">
+  <p><strong>Dompet Keluarga</strong> — dibuat untuk keluarga Indonesia. Semua data hanya tersimpan di perambanmu (localStorage); tidak ada data yang dikirim ke mana pun.</p>
+  <p><button id="reset-seed" type="button" class="linklike">Kembalikan data contoh</button> · <span id="foot-note"></span></p>
+</footer>
+</body>
+</html>
